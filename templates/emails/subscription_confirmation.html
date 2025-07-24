@@ -1,0 +1,58 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Welcome to CVBioLabs - Subscription Confirmed{% endblock %}
+
+{% block content %}
+<div class="greeting">
+    Welcome to CVBioLabs! 🎉
+</div>
+
+<div class="content-text">
+    Thank you for subscribing to CVBioLabs updates! We're excited to have you join our community of health-conscious individuals.
+</div>
+
+<div class="success-box">
+    <strong>✅ Subscription Confirmed</strong><br>
+    Your email address <strong>{{ recipient_email }}</strong> has been successfully added to our mailing list.
+</div>
+
+<div class="content-text">
+    <strong>What you can expect from us:</strong>
+</div>
+
+<div class="content-text">
+    📧 <strong>Health Tips & Insights:</strong> Regular updates on preventive healthcare and wellness tips<br>
+    🔬 <strong>New Test Announcements:</strong> Be the first to know about our latest diagnostic services<br>
+    💰 <strong>Exclusive Offers:</strong> Special discounts and promotional packages for subscribers<br>
+    📊 <strong>Health Awareness:</strong> Important health screening reminders and seasonal health advice<br>
+    🏥 <strong>Company Updates:</strong> News about CVBioLabs services, facilities, and achievements
+</div>
+
+<div class="info-box">
+    <strong>🔒 Your Privacy Matters</strong><br>
+    We respect your privacy and will never share your email address with third parties. You can unsubscribe at any time using the link below.
+</div>
+
+
+
+<div class="content-text">
+    <strong>Need Help?</strong><br>
+    If you have any questions or need assistance, our support team is here to help:
+</div>
+
+
+
+<div class="content-text">
+    Thank you for choosing CVBioLabs for your healthcare needs. We look forward to supporting your journey to better health!
+</div>
+
+<div class="content-text">
+    <strong>Best regards,</strong><br>
+    The CVBioLabs Team<br>
+    <em>{{ company_tagline }}</em>
+</div>
+
+<hr style="border: none; border-top: 1px solid #e0e0e0; margin: 30px 0;">
+
+
+{% endblock %}

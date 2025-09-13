@@ -1,0 +1,55 @@
+2025-09-11 12:29:01,972 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:7000
+ * Running on http://192.168.0.7:7000
+2025-09-11 12:29:01,973 INFO werkzeug [33mPress CTRL+C to quit[0m
+2025-09-11 12:29:04,535 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:04] "GET / HTTP/1.1" 200 -
+2025-09-11 12:29:04,832 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:04] "[36mGET /static/images/test3.png HTTP/1.1[0m" 304 -
+2025-09-11 12:29:04,834 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:04] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:29:05,053 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-11 12:29:06,692 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:06] "GET /login HTTP/1.1" 200 -
+2025-09-11 12:29:06,743 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:06] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:29:28,574 INFO __main__ Using development reCAPTCHA token
+2025-09-11 12:29:29,839 INFO mysql.connector package: mysql.connector.plugins
+2025-09-11 12:29:29,840 INFO mysql.connector plugin_name: caching_sha2_password
+2025-09-11 12:29:29,841 INFO mysql.connector AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-11 12:29:29,857 WARNING security SECURITY EVENT: {'event_type': 'FAILED_LOGIN', 'details': {'email': 'guptaa7955@gmail.com', 'reason': 'Invalid credentials - no matching account found', 'ip': '127.0.0.1'}, 'timestamp': '2025-09-11 06:59:29.857354', 'remote_addr': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', 'endpoint': 'login'}
+2025-09-11 12:29:29,858 WARNING security Failed login attempt - IP: 127.0.0.1, Email: guptaa7955@gmail.com, Reason: Invalid credentials
+2025-09-11 12:29:29,868 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:29] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-09-11 12:29:34,371 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:34] "GET /forgot_password HTTP/1.1" 200 -
+2025-09-11 12:29:35,832 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:29:35] "GET /login HTTP/1.1" 200 -
+2025-09-11 12:30:01,157 INFO __main__ Using development reCAPTCHA token
+2025-09-11 12:30:02,689 INFO email_service Logo base64 generated from CV.png
+2025-09-11 12:30:20,079 INFO email_service Email sent successfully to guptaa7955@gmail.com: Email Verification Required
+2025-09-11 12:30:20,086 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:30:20] "POST /signup HTTP/1.1" 200 -
+2025-09-11 12:30:20,136 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:30:20] "GET /verify-otp HTTP/1.1" 200 -
+2025-09-11 12:30:54,425 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:30:54] "[32mPOST /verify-otp HTTP/1.1[0m" 302 -
+2025-09-11 12:30:56,281 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:30:56] "GET / HTTP/1.1" 200 -
+2025-09-11 12:30:56,355 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:30:56] "[36mGET /static/images/test3.png HTTP/1.1[0m" 304 -
+2025-09-11 12:30:56,359 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:30:56] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:31:02,251 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:02] "GET /dashboard HTTP/1.1" 200 -
+2025-09-11 12:31:02,320 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:02] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:31:20,439 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:20] "GET / HTTP/1.1" 200 -
+2025-09-11 12:31:20,502 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:20] "[36mGET /static/images/test3.png HTTP/1.1[0m" 304 -
+2025-09-11 12:31:20,503 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:20] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:31:24,643 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:24] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-09-11 12:31:24,671 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:24] "GET / HTTP/1.1" 200 -
+2025-09-11 12:31:24,730 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:24] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:31:24,733 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:24] "[36mGET /static/images/test3.png HTTP/1.1[0m" 304 -
+2025-09-11 12:31:26,357 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:26] "GET /login HTTP/1.1" 200 -
+2025-09-11 12:31:26,417 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:31:26] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:32:28,996 INFO __main__ Using development reCAPTCHA token
+2025-09-11 12:32:30,695 WARNING security SECURITY EVENT: {'event_type': 'FAILED_LOGIN', 'details': {'email': 'info@cvbiolabs.com', 'reason': 'Invalid credentials - no matching account found', 'ip': '127.0.0.1'}, 'timestamp': '2025-09-11 07:02:30.695587', 'remote_addr': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', 'endpoint': 'login'}
+2025-09-11 12:32:30,698 WARNING security Failed login attempt - IP: 127.0.0.1, Email: info@cvbiolabs.com, Reason: Invalid credentials
+2025-09-11 12:32:30,707 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:32:30] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-09-11 12:33:10,126 INFO __main__ Using development reCAPTCHA token
+2025-09-11 12:33:11,752 INFO __main__ Session regenerated successfully
+2025-09-11 12:33:11,753 INFO audit {"action": "AUTH_LOGIN", "user_id": 0, "user_role": "admin", "ip_address": "127.0.0.1", "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36", "endpoint": "login", "timestamp": "2025-09-11T07:03:11.753138", "details": {"email": "viswarupasv@gmail.com", "success": true}}
+2025-09-11 12:33:11,754 ERROR api_security Token generation failed: module 'jwt' has no attribute 'encode'
+2025-09-11 12:33:11,762 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:33:11] "POST /login HTTP/1.1" 200 -
+2025-09-11 12:33:14,934 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:33:14] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-09-11 12:33:14,997 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:33:14] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
+2025-09-11 12:34:27,849 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:34:27] "[32mGET /admin/logout HTTP/1.1[0m" 302 -
+2025-09-11 12:34:27,879 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:34:27] "GET / HTTP/1.1" 200 -
+2025-09-11 12:34:27,948 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:34:27] "[36mGET /static/images/test3.png HTTP/1.1[0m" 304 -
+2025-09-11 12:34:27,955 INFO werkzeug 127.0.0.1 - - [11/Sep/2025 12:34:27] "[36mGET /static/images/CV.png HTTP/1.1[0m" 304 -
